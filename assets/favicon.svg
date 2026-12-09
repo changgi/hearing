@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hearing">
+<rect width="64" height="64" rx="13" fill="#1f3a5f"/>
+<rect x="14" y="12" width="30" height="40" rx="4" fill="#f0f5fa"/>
+<path d="M20 21h18M20 27h18M20 33h12" stroke="#1f3a5f" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="45" cy="45" r="12" fill="#9a3f22"/>
+<path d="M39.5 45.2l3.6 3.6 7-7.2" stroke="#f0f5fa" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

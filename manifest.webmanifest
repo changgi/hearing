@@ -1,0 +1,14 @@
+{
+  "name": "Hearing",
+  "short_name": "Hearing",
+  "description": "행정처분 대장의 사전통지·의견청취·이유 제시·처분 방식·불복 안내·처분기준·집행과 등록을 여덟 신호로 판정하고, 절차가 빠진 처분을 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f4",
+  "theme_color": "#1f3a5f",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
